@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diário bordo</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0b6efd"/>
+
+    <link rel="icon" href="icons/icon-192.png" sizes="192x192">
+</head>
+<body>
+    <header class="topbar">
+        <h1>Diário bordo</h1>
+        <button id="installBtn" class="install-btn">Instalar App</button>
+    </header>  
+    
+    <main class="container">
+        <section class="form-section card">
+            <h2>Nova entrada</h2>
+            <form id="entryForm">
+                <label>
+                    Título
+                    <input type="text" id="title" name="title" required maxlength="100">
+                </label>
+
+                <label>
+                    Descrição
+                    <textarea id="description" name="description" rows="4" required></textarea>
+                </label>
+
+                <label>
+                    Data
+                    <input type="date" id="date" name="date" required>
+                </label>
+
+                <div class="actions">
+                    <button type="submit" class="btn-primary">Salvar</button>
+                    
+                </div>
+            </form>
+        </section>
+
+        <section class="list-section card">
+            <h2>Entradas</h2>
+            <div id="entriesList" class="entries-list">
+                <!-- Entradas serão renderizadas aqui -->
+            </div>
+            <div id="emptyState" class="empty">Nada por enquanto - adicione sua  primeira  entrada</div>
+        </section>
+    </main>
+
+    <footer class="footer">Feito com ❤️ — funciona offline e pode ser instalado.</footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
